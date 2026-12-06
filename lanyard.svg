@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 395" role="img" aria-labelledby="title">
   <title id="title">Swinging GitHub ID badge for Rupam Bhardwaj</title>
   <defs>
-    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#3a2056"/><stop offset="1" stop-color="#181025"/></linearGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#3a3a3a"/><stop offset="1" stop-color="#101010"/></linearGradient>
     <linearGradient id="shine"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="badge"><rect x="115" y="138" width="210" height="224" rx="17"/></clipPath>
   </defs>
   <g>
     <animateTransform attributeName="transform" type="rotate" values="-5 220 0;5 220 0;-5 220 0" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="4s" repeatCount="indefinite"/>
-    <path d="M185 -8 216 110M255 -8 224 110" stroke="#8d55ce" stroke-width="17"/>
-    <path d="M185 -8 216 110M255 -8 224 110" stroke="#ff80bb" stroke-width="2" stroke-dasharray="4 7"/>
-    <rect x="210" y="102" width="20" height="35" rx="9" fill="#c7a9de" stroke="#3e2557" stroke-width="2"/>
-    <rect x="115" y="138" width="210" height="224" rx="17" fill="url(#card)" stroke="#ac71ff" stroke-width="2"/>
-    <rect x="205" y="146" width="30" height="6" rx="3" fill="#110b1d"/>
-    <circle cx="220" cy="205" r="34" fill="#221433" stroke="#ff80bb" stroke-width="2"/>
+    <path d="M185 -8 216 110M255 -8 224 110" stroke="#727272" stroke-width="17"/>
+    <path d="M185 -8 216 110M255 -8 224 110" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 7"/>
+    <rect x="210" y="102" width="20" height="35" rx="9" fill="#c4c4c4" stroke="#414141" stroke-width="2"/>
+    <rect x="115" y="138" width="210" height="224" rx="17" fill="url(#card)" stroke="#a0a0a0" stroke-width="2"/>
+    <rect x="205" y="146" width="30" height="6" rx="3" fill="#0c0c0c"/>
+    <circle cx="220" cy="205" r="34" fill="#202020" stroke="#ffffff" stroke-width="2"/>
     <g text-anchor="middle" font-family="ui-monospace,Consolas,monospace">
-      <text x="220" y="213" fill="#ff9ccc" font-weight="bold" font-size="23">RB</text>
-      <text x="220" y="266" fill="#fff0fb" font-weight="bold" font-size="16">RUPAM BHARDWAJ</text>
-      <text x="220" y="288" fill="#d2bbff" font-size="13">@rupambhardwaj4</text>
+      <text x="220" y="213" fill="#eeeeee" font-weight="bold" font-size="23">RB</text>
+      <text x="220" y="266" fill="#ffffff" font-weight="bold" font-size="16">RUPAM BHARDWAJ</text>
+      <text x="220" y="288" fill="#cecece" font-size="13">@rupambhardwaj4</text>
     </g>
-    <path d="M163 311v24m6-24v24m7-24v24m5-24v24m8-24v24m4-24v24m8-24v24m7-24v24m5-24v24m9-24v24m4-24v24m7-24v24m9-24v24m5-24v24m6-24v24m6-24v24m8-24v24m7-24v24" stroke="#f1ddff" stroke-width="2"/>
+    <path d="M163 311v24m6-24v24m7-24v24m5-24v24m8-24v24m4-24v24m8-24v24m7-24v24m5-24v24m9-24v24m4-24v24m7-24v24m9-24v24m5-24v24m6-24v24m6-24v24m8-24v24m7-24v24" stroke="#e3e3e3" stroke-width="2"/>
     <g clip-path="url(#badge)">
       <path d="M-110 138h65l-90 224h-65z" fill="url(#shine)">
         <animateTransform attributeName="transform" type="translate" values="0 0;570 0;570 0" keyTimes="0;.55;1" dur="5s" repeatCount="indefinite"/>

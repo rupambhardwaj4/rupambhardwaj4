@@ -1,25 +1,21 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=1">
-    <img src="banner-light.svg?v=1" width="960" alt="Rupam Bhardwaj — GitHub profile">
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=2">
+    <img src="banner-light.svg?v=2" width="960" alt="Rupam Bhardwaj — GitHub profile">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rupambhardwaj4"><img src="lanyard.svg?v=1" width="300" alt="Swinging GitHub ID badge for Rupam Bhardwaj"></a>
+  <a href="https://github.com/rupambhardwaj4"><img src="lanyard.svg?v=2" width="300" alt="Swinging GitHub ID badge for Rupam Bhardwaj"></a>
 </p>
 
-## About me
+## About this repository
 
-I’m a B.Tech Computer Science and Engineering student at Meerut Institute of Technology. I build responsive interfaces and explore AI integration, data annotation, and LLM evaluation.
+This repository contains my GitHub profile README and its black-and-white animated SVGs. I’m a B.Tech Computer Science and Engineering student at Meerut Institute of Technology, and my work spans frontend development and AI integration.
 
 [LinkedIn](https://www.linkedin.com/in/rupam-bhardwaj-260b61319/) · [Email](mailto:rupambhardwaj4@gmail.com) · [Portfolio](https://rupambhardwaj4.github.io/Portfolio/)
 
-## Tech stack
-
-JavaScript · HTML · CSS · React · Framer Motion · Python · Java · Flutter · Git
-
-## Featured projects
+## Featured repositories
 
 | Project | What it does |
 | --- | --- |
