@@ -5,36 +5,36 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4"><img src="lanyard.svg?v=2" width="300" alt="Swinging GitHub ID badge for Rupam Bhardwaj"></a>
-</p>
+# Rupam Bhardwaj
 
-## About this repository
-
-This repository contains my GitHub profile README and its black-and-white animated SVGs. I’m a B.Tech Computer Science and Engineering student at Meerut Institute of Technology, and my work spans frontend development and AI integration.
+I build web interfaces and full-stack projects. I’m pursuing a B.Tech in Computer Science and Engineering at Meerut Institute of Technology, with interests in frontend development and AI integration.
 
 [LinkedIn](https://www.linkedin.com/in/rupam-bhardwaj-260b61319/) · [Email](mailto:rupambhardwaj4@gmail.com) · [Portfolio](https://rupambhardwaj4.github.io/Portfolio/)
 
 ## Featured repositories
 
-| Project | What it does |
-| --- | --- |
-| [CampusCode](https://github.com/rupambhardwaj4/CampusCode) | Browser-based code compiler and judge with Node.js, PostgreSQL, Docker, and Piston. |
-| [Portfolio](https://github.com/rupambhardwaj4/Portfolio) | Responsive portfolio with animated interfaces and lazy loading. |
-| [Yum Maker](https://github.com/rupambhardwaj4/Yum-Maker) | Recipe generator with a responsive interface. |
-| [Velliton HR](https://github.com/rupambhardwaj4/VellitonHr) | Recruitment, payroll, and compliance workflows. |
-| [QT Consultancy](https://github.com/rupambhardwaj4/QT-consultancy) | Responsive consultancy website. |
+- [**CampusCode**](https://github.com/rupambhardwaj4/CampusCode) runs and judges code in the browser. Built with Node.js, Express, PostgreSQL, Docker, and Piston.
+- [**Portfolio**](https://github.com/rupambhardwaj4/Portfolio) showcases my work with responsive layouts, motion, and lazy-loaded content.
+- [**Yum Maker**](https://github.com/rupambhardwaj4/Yum-Maker) is a recipe generator with a responsive web interface.
+- [**Velliton HR**](https://github.com/rupambhardwaj4/VellitonHr) brings recruitment, payroll, and compliance workflows into one application.
+- [**QT Consultancy**](https://github.com/rupambhardwaj4/QT-consultancy) is a responsive website for a consultancy.
 
-[All repositories](https://github.com/rupambhardwaj4?tab=repositories) · [GitHub activity](https://github.com/rupambhardwaj4?tab=overview#contribution-activity)
+[Browse all repositories](https://github.com/rupambhardwaj4?tab=repositories)
 
-<details>
-<summary>Experience and education</summary>
+## Technologies
 
-- Frontend Developer Intern at Qualithar Consultancy, July 2025
-- Android Developer Virtual Intern through EduSkills and Google for Developers, January–March 2025
-- Frontend Developer at QT Consultants, September–November 2024
-- Web Development Virtual Intern through Future Skills Prime (NASSCOM), July–August 2024
-- Frontend Developer at Hackspire 2024
-- B.Tech in Computer Science and Engineering, Meerut Institute of Technology, 2023–2027
+- **Frontend** — JavaScript, HTML, CSS, React, and Framer Motion
+- **Backend and tools** — Node.js, Express, PostgreSQL, Docker, and Git
+- **Other languages and platforms** — Python, Java, and Flutter
 
-</details>
+## Experience
+
+- **Qualithar Consultancy** — Frontend Developer Intern, July 2025
+- **EduSkills and Google for Developers** — Android Developer Virtual Intern, January–March 2025
+- **QT Consultants** — Frontend Developer, September–November 2024
+- **Future Skills Prime (NASSCOM)** — Web Development Virtual Intern, July–August 2024
+- **Hackspire 2024** — Frontend Developer
+
+<p align="center">
+  <img src="lanyard.svg?v=2" width="190" alt="Animated ID badge for Rupam Bhardwaj">
+</p>
