@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 158" role="img" aria-labelledby="title">
+  <title id="title">GitHub activity snapshot for 6 December 2026</title>
+  <style>
+    .metric { animation: appear .65s ease-out both; }
+    .second { animation-delay: .16s; }
+    .third { animation-delay: .32s; }
+    @keyframes appear { from { opacity: 0; transform: translateY(6px); } }
+    @media (prefers-reduced-motion: reduce) { .metric { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="758" height="156" rx="15" fill="#101010" stroke="#808080" stroke-width="2"/>
+  <path d="M253 24v80m254-80v80M24 115h712" stroke="#666"/>
+  <g font-family="ui-monospace,Consolas,monospace" text-anchor="middle">
+    <g class="metric">
+      <text x="127" y="64" fill="#fff" font-size="37" font-weight="bold">154</text>
+      <text x="127" y="92" fill="#ccc" font-size="14">contributions / last year</text>
+    </g>
+    <g class="metric second">
+      <text x="380" y="64" fill="#fff" font-size="37" font-weight="bold">16</text>
+      <text x="380" y="92" fill="#ccc" font-size="14">repositories</text>
+    </g>
+    <g class="metric third">
+      <text x="633" y="64" fill="#fff" font-size="37" font-weight="bold">05</text>
+      <text x="633" y="92" fill="#ccc" font-size="14">featured projects</text>
+    </g>
+    <text x="380" y="139" fill="#ccc" font-size="12">PROFILE SNAPSHOT  /  06 DEC 2026</text>
+  </g>
+</svg>

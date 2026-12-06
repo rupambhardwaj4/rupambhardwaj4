@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=2">
-    <img src="banner-light.svg?v=2" width="960" alt="Rupam Bhardwaj — GitHub profile">
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=3">
+    <img src="banner-light.svg?v=3" width="960" alt="Rupam Bhardwaj — GitHub profile with an animated portrait hologram">
   </picture>
 </p>
 
@@ -21,6 +21,10 @@ I build web interfaces and full-stack projects. I’m pursuing a B.Tech in Compu
 
 [Browse all repositories](https://github.com/rupambhardwaj4?tab=repositories)
 
+## GitHub activity
+
+<a href="https://github.com/rupambhardwaj4#contribution-activity"><img src="activity.svg?v=1" width="760" alt="GitHub snapshot for 6 December 2026: 154 contributions in the last year, 16 repositories, and 5 featured projects"></a>
+
 ## Technologies
 
 - **Frontend** — JavaScript, HTML, CSS, React, and Framer Motion
@@ -36,5 +40,5 @@ I build web interfaces and full-stack projects. I’m pursuing a B.Tech in Compu
 - **Hackspire 2024** — Frontend Developer
 
 <p align="center">
-  <img src="lanyard.svg?v=2" width="190" alt="Animated ID badge for Rupam Bhardwaj">
+  <img src="lanyard.svg?v=3" width="190" alt="Animated ID badge with Rupam Bhardwaj’s portrait">
 </p>
