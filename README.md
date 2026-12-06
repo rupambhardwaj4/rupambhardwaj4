@@ -1,68 +1,95 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/banner-dark.svg">
-    <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/banner-light.svg" width="960" alt="Rupam Bhardwaj — GitHub profile with an animated portrait hologram">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=portfolio-1">
+  <img src="banner-light.svg?v=portfolio-1" width="960" alt="Rupam Bhardwaj’s animated developer banner with a portrait hologram">
+</picture>
 
-<p align="center">
-  <img src="profile-about.svg?v=1" width="960" alt="About me. I build web interfaces and full-stack applications. I am a B.Tech CSE student at Meerut Institute of Technology and work in frontend development and AI integration.">
-</p>
+# Rupam Bhardwaj
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rupam-bhardwaj-260b61319/"><img src="profile-linkedin.svg?v=1" width="150" alt="LinkedIn"></a>
-  <a href="mailto:rupambhardwaj4@gmail.com"><img src="profile-email.svg?v=1" width="150" alt="Email"></a>
-  <a href="https://rupambhardwaj4.github.io/Portfolio/"><img src="profile-live.svg?v=1" width="150" alt="Live portfolio"></a>
-</p>
+**Software Developer | Full-Stack Web Development**  
+Delhi, India
 
-<p align="center">
-  <img src="profile-projects.svg?v=2" width="960" alt="Popular and featured repositories">
-</p>
+I’m a Computer Science and Engineering undergraduate at Meerut Institute of Technology. I build full-stack applications with React.js, Django, Node.js, and PostgreSQL, with an emphasis on REST APIs, backend systems, and algorithmic problem-solving.
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/rupambhardwaj4"><img src="profile-repository.svg?v=1" width="960" alt="rupambhardwaj4. GitHub profile README and black-and-white animations."></a>
-</p>
+I’m interested in software architecture, applications that scale, and practical uses of AI. I’m strengthening my Java, data structures, algorithms, and software engineering fundamentals as I pursue a software engineering role.
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/CampusCode"><img src="profile-campuscode.svg?v=1" width="960" alt="CampusCode. Browser-based code execution and judging. Node.js, Express, PostgreSQL, Docker, and Piston."></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/rupam-bhardwaj-260b61319/) · [GitHub](https://github.com/rupambhardwaj4) · [Email](mailto:rupambhardwaj4@gmail.com) · [Portfolio](https://rupambhardwaj4.github.io/Portfolio/)
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/Portfolio"><img src="profile-portfolio.svg?v=1" width="960" alt="Portfolio. Personal portfolio with responsive layouts and motion."></a>
-</p>
+## Selected engineering projects
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/Fooddelivery"><img src="profile-fooddelivery.svg?v=1" width="960" alt="Fooddelivery. Food delivery project written in JavaScript."></a>
-</p>
+### SmartSlot · Timetable Optimization & Scheduling System
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/Yum-Maker"><img src="profile-yum.svg?v=1" width="960" alt="Yum Maker. Recipe generator with a responsive web interface."></a>
-</p>
+Academic minor project that generates clash-free weekly timetables by modeling faculty, sections, rooms, and time slots as a constraint satisfaction problem.
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/VellitonHr"><img src="profile-velliton.svg?v=1" width="960" alt="Velliton HR. Recruitment, payroll, and compliance workflows."></a>
-</p>
+**Stack** · Python, Django REST Framework, React.js, SQLite, JWT
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4/QT-consultancy"><img src="profile-qt.svg?v=1" width="960" alt="QT Consultancy. Responsive website for a consultancy."></a>
-</p>
+- Implemented deterministic backtracking with minimum remaining values (MRV) ordering, hard-constraint checks, and weighted soft-constraint scoring.
+- In the project benchmark, the engine scheduled **40 lectures in under 50 ms with zero conflicts**.
+- Built a JWT-secured REST API over a 12-table schema, with timetable history restoration and CSV/PDF export. The project includes **19 automated engine and API tests**.
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4?tab=repositories"><img src="profile-all.svg?v=1" width="210" alt="Browse all repositories"></a>
-</p>
+### [CampusCode](https://github.com/rupambhardwaj4/CampusCode) · Online Code Execution & Judging Platform
 
-<p align="center">
-  <img src="profile-stack.svg?v=1" width="960" alt="Technologies. Frontend: JavaScript, HTML, CSS, React, and Framer Motion. Backend: Node.js, Express, PostgreSQL, and Docker. Also Git, Python, Java, and Flutter.">
-</p>
+Browser-based platform for running code in multiple languages and evaluating submissions against automated test cases.
 
-<p align="center">
-  <img src="profile-experience.svg?v=1" width="960" alt="Experience. Frontend intern at Qualithar Consultancy, July 2025. Android intern through EduSkills and Google, January–March 2025. Frontend developer at QT Consultants, September–November 2024. Web intern through NASSCOM Future Skills Prime, July–August 2024. Frontend developer at Hackspire, 2024.">
-</p>
+**Stack** · Node.js, Express.js, PostgreSQL, Docker, Piston API
 
-<p align="center">
-  <a href="https://github.com/rupambhardwaj4#contribution-activity"><img src="profile-activity.svg?v=1" width="960" alt="GitHub activity snapshot, 6 December 2026: 154 contributions in the last year and 16 repositories. Open current activity."></a>
-</p>
+- Integrated a self-hosted Piston execution engine and used separate Docker Compose setups for the runner and database.
+- Designed PostgreSQL schemas and migration scripts, and added middleware for authentication, request validation, and error handling.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/lanyard.svg" width="190" alt="Animated ID badge with Rupam Bhardwaj’s portrait">
-</p>
+### [DevConnect](https://github.com/rupambhardwaj4/DEV-CONNECT) · Developer Networking & Job Matching
+
+**In development.** A full-stack application for developer profiles, job discovery, and recruiter workflows.
+
+**Stack** · React.js, Tailwind CSS, Express.js, Prisma ORM, PostgreSQL, JWT
+
+- Implemented JWT sessions, bcrypt password hashing, role and ownership checks, Zod validation, and server-side GitHub import.
+- Built deterministic 100-point matching with SQL-side filtering, recruiter job posting management, and application pipelines.
+- The repository documents **123 API checks** covering authentication, filtering, permissions, and recruiter and application flows.
+
+## Technical skills
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,react,django,nodejs,postgres,docker,git&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=js,py,react,django,nodejs,postgres,docker,git&amp;theme=light" width="360" alt="JavaScript, Python, React, Django, Node.js, PostgreSQL, Docker, and Git">
+</picture>
+
+- **Languages** · JavaScript, Python, HTML5, CSS3. Familiar with Java and C.
+- **Frontend** · React.js, Tailwind CSS, Framer Motion, EJS, responsive web design.
+- **Backend and APIs** · Node.js, Express.js, Django, Django REST Framework, REST APIs, middleware.
+- **Databases** · PostgreSQL, SQLite.
+- **Deployment** · Docker Compose, Netlify, Vercel, GitHub Pages, CI/CD.
+- **Developer tools** · Git, GitHub, VS Code, Figma, Chrome DevTools.
+
+## Experience
+
+**Android Developer Virtual Intern · EduSkills and Google for Developers**  
+January–March 2025 · Remote  
+Completed a 10-week Android development program and built mobile applications through mentor-guided assignments.
+
+**Frontend Developer · QT Consultants Limited**  
+September–November 2024 · Remote  
+Built responsive interfaces with React.js, HTML5, and CSS3 while maintaining web standards. Conducted user research and developed personas to guide usability improvements.
+
+**Web Development Virtual Intern · Future Skills Prime (NASSCOM)**  
+July–August 2024 · Remote  
+Completed a six-week full-stack development program covering web application development, version control, and deployment.
+
+## Education
+
+**B.Tech in Computer Science and Engineering**  
+Meerut Institute of Technology, Meerut · 2023–2027 (expected) · SGPA 7.8/10
+
+## Certifications and training
+
+- Full Stack Web Development with AI Tools · Edunet Foundation and AICTE · January 2026
+- Web, Mobile Development Virtual Internship (PBEL) · IBM · August 2025
+- Python Zero to Hero · GUVI · October 2024
+- Cybersecurity Essentials · Cisco Networking Academy · August 2023
+
+## GitHub activity
+
+[Live contribution graph](https://github.com/rupambhardwaj4#contributions-calendar) · [Public repositories](https://github.com/rupambhardwaj4?tab=repositories) · Language breakdowns for [CampusCode](https://github.com/rupambhardwaj4/CampusCode#languages) and [DevConnect](https://github.com/rupambhardwaj4/DEV-CONNECT#languages)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;theme=github-dark-blue&amp;hide_total_contributions=true">
+  <img src="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;theme=default&amp;hide_total_contributions=true" width="420" alt="Current and longest GitHub contribution streaks">
+</picture>
