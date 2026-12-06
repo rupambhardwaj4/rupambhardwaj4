@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="647" viewBox="0 0 840 647" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="323.5" viewBox="0 0 520 323.5" role="img" aria-labelledby="title">
   <title id="title">DevConnect</title>
   <style>
-  .frame { fill:#fff; stroke:#0969da; }
-  .inner { fill:none; stroke:#57606a; }
-  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
-  .copy { fill:#1f2328; }
-  .muted { fill:#424a53; }
-  .accent { fill:#0969da; }
-  .gradient-start { stop-color:#1f2328; }
-  .gradient-end { stop-color:#0969da; }
+  .frame { fill:#fff; stroke:#161616; }
+  .inner { fill:none; stroke:#777777; }
+  .terminal { fill:#f4f4f4; stroke:#bcbcbc; }
+  .copy { fill:#151515; }
+  .muted { fill:#464646; }
+  .accent { fill:#161616; }
+  .gradient-start { stop-color:#151515; }
+  .gradient-end { stop-color:#161616; }
   @media (prefers-color-scheme: dark) {
-    .frame { fill:#0d1117; stroke:#58a6ff; }
-    .inner { stroke:#8b949e; }
-    .terminal { fill:#161b22; stroke:#456890; }
-    .copy { fill:#f0f6fc; }
-    .muted { fill:#c9d1d9; }
-    .accent { fill:#58a6ff; }
-    .gradient-start { stop-color:#f0f6fc; }
-    .gradient-end { stop-color:#58a6ff; }
+    .frame { fill:#101010; stroke:#ffffff; }
+    .inner { stroke:#8d8d8d; }
+    .terminal { fill:#191919; stroke:#6b6b6b; }
+    .copy { fill:#ffffff; }
+    .muted { fill:#cccccc; }
+    .accent { fill:#ffffff; }
+    .gradient-start { stop-color:#ffffff; }
+    .gradient-end { stop-color:#ffffff; }
   }
 </style>
   <defs><linearGradient id="name"><stop class="gradient-start"/><stop class="gradient-end" offset="1"/></linearGradient></defs>
-  <rect class="frame" x="2" y="2" width="836" height="643" rx="24" stroke-width="2"/>
-  <rect class="inner" x="12" y="12" width="816" height="623" rx="17"/>
-  <rect class="terminal" x="34" y="31" width="772" height="41" rx="9"/>
+  <rect class="frame" x="1.2381" y="1" width="517.524" height="321.5" rx="14.4" stroke-width="2"/>
+  <rect class="inner" x="7.42857" y="6" width="505.143" height="311.5" rx="10.2"/>
+  <rect class="terminal" x="21.0476" y="15.5" width="477.905" height="20.5" rx="5.4"/>
   <g font-family="Consolas, Liberation Mono, monospace">
-    <text class="copy" x="51" y="57" font-size="18">rupam@github:~$ cat projects/devconnect.md</text>
-    <text class="accent" x="785" y="57" font-size="19" text-anchor="end">▮</text>
+    <text class="copy" x="31.5714" y="28.5" font-size="10">rupam@github:~$ cat projects/devconnect.md</text>
+    <text class="accent" x="485.952" y="28.5" font-size="10" text-anchor="end">▮</text>
   </g>
-  <text x="39" y="131" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#name)">DevConnect</text>
-  <g font-family="Consolas, Liberation Mono, monospace" font-size="21">
-    <text class="copy" x="40" y="172">Developer Networking &amp; Job Matching</text>
-    <text class="accent" x="40" y="215">In development. A full-stack application for developer</text>
-    <text class="accent" x="40" y="245">profiles, job discovery, and recruiter workflows.</text>
-    <text class="accent" x="40" y="288">Stack · React.js, Tailwind CSS, Express.js, Prisma ORM,</text>
-    <text class="accent" x="40" y="318">PostgreSQL, JWT</text>
-    <text class="copy" x="62" y="361">Implemented JWT sessions, bcrypt password hashing, role</text>
-    <circle class="accent" cx="45" cy="354" r="3"/>
-    <text class="copy" x="62" y="391">and ownership checks, Zod validation, and server-side</text>
-    <text class="copy" x="62" y="421">GitHub import.</text>
-    <text class="copy" x="62" y="451">Built deterministic 100-point matching with SQL-side</text>
-    <circle class="accent" cx="45" cy="444" r="3"/>
-    <text class="copy" x="62" y="481">filtering, recruiter job posting management, and</text>
-    <text class="copy" x="62" y="511">application pipelines.</text>
-    <text class="copy" x="62" y="541">The repository documents 123 API checks covering</text>
-    <circle class="accent" cx="45" cy="534" r="3"/>
-    <text class="copy" x="62" y="571">authentication, filtering, permissions, and recruiter and</text>
-    <text class="copy" x="62" y="601">application flows.</text>
+  <text x="24.1429" y="65.5" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="url(#name)">DevConnect</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="10">
+    <text class="copy" x="24.7619" y="86">Developer Networking &amp; Job Matching</text>
+    <text class="accent" x="24.7619" y="107.5">In development. A full-stack application for developer</text>
+    <text class="accent" x="24.7619" y="122.5">profiles, job discovery, and recruiter workflows.</text>
+    <text class="accent" x="24.7619" y="144">Stack · React.js, Tailwind CSS, Express.js, Prisma ORM,</text>
+    <text class="accent" x="24.7619" y="159">PostgreSQL, JWT</text>
+    <text class="copy" x="38.381" y="180.5">Implemented JWT sessions, bcrypt password hashing, role</text>
+    <circle class="accent" cx="27.8571" cy="177" r="1.8"/>
+    <text class="copy" x="38.381" y="195.5">and ownership checks, Zod validation, and server-side</text>
+    <text class="copy" x="38.381" y="210.5">GitHub import.</text>
+    <text class="copy" x="38.381" y="225.5">Built deterministic 100-point matching with SQL-side</text>
+    <circle class="accent" cx="27.8571" cy="222" r="1.8"/>
+    <text class="copy" x="38.381" y="240.5">filtering, recruiter job posting management, and</text>
+    <text class="copy" x="38.381" y="255.5">application pipelines.</text>
+    <text class="copy" x="38.381" y="270.5">The repository documents 123 API checks covering</text>
+    <circle class="accent" cx="27.8571" cy="267" r="1.8"/>
+    <text class="copy" x="38.381" y="285.5">authentication, filtering, permissions, and recruiter and</text>
+    <text class="copy" x="38.381" y="300.5">application flows.</text>
   </g>
 </svg>

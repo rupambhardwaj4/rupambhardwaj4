@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="92" height="37" viewBox="0 0 92 37" role="img" aria-labelledby="title">
   <title id="title">Email</title>
   <style>
-  .frame { fill:#fff; stroke:#0969da; }
-  .inner { fill:none; stroke:#57606a; }
-  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
-  .copy { fill:#1f2328; }
-  .muted { fill:#424a53; }
-  .accent { fill:#0969da; }
-  .gradient-start { stop-color:#1f2328; }
-  .gradient-end { stop-color:#0969da; }
+  .frame { fill:#fff; stroke:#161616; }
+  .inner { fill:none; stroke:#777777; }
+  .terminal { fill:#f4f4f4; stroke:#bcbcbc; }
+  .copy { fill:#151515; }
+  .muted { fill:#464646; }
+  .accent { fill:#161616; }
+  .gradient-start { stop-color:#151515; }
+  .gradient-end { stop-color:#161616; }
   @media (prefers-color-scheme: dark) {
-    .frame { fill:#0d1117; stroke:#58a6ff; }
-    .inner { stroke:#8b949e; }
-    .terminal { fill:#161b22; stroke:#456890; }
-    .copy { fill:#f0f6fc; }
-    .muted { fill:#c9d1d9; }
-    .accent { fill:#58a6ff; }
-    .gradient-start { stop-color:#f0f6fc; }
-    .gradient-end { stop-color:#58a6ff; }
+    .frame { fill:#101010; stroke:#ffffff; }
+    .inner { stroke:#8d8d8d; }
+    .terminal { fill:#191919; stroke:#6b6b6b; }
+    .copy { fill:#ffffff; }
+    .muted { fill:#cccccc; }
+    .accent { fill:#ffffff; }
+    .gradient-start { stop-color:#ffffff; }
+    .gradient-end { stop-color:#ffffff; }
   }
 </style>
   <rect class="terminal" x="1" y="1" width="90" height="35" rx="8"/>
-  <text class="accent" x="12" y="24" font-family="Consolas, Liberation Mono, monospace" font-size="15">Email ↗</text>
+  <text class="accent" x="12" y="24" font-family="Consolas, Liberation Mono, monospace" font-size="10">Email ↗</text>
 </svg>
