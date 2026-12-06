@@ -87,7 +87,7 @@ Meerut Institute of Technology, Meerut · 2023–2027 (expected) · SGPA 7.8/10
 
 ## GitHub activity
 
-[Live contribution graph](https://github.com/rupambhardwaj4#contributions-calendar) · [Public repositories](https://github.com/rupambhardwaj4?tab=repositories) · Language breakdowns for [CampusCode](https://github.com/rupambhardwaj4/CampusCode#languages) and [DevConnect](https://github.com/rupambhardwaj4/DEV-CONNECT#languages)
+[Live contribution graph](https://github.com/rupambhardwaj4#js-contribution-activity-description) · [Public repositories](https://github.com/rupambhardwaj4?tab=repositories) · See repository language breakdowns on [CampusCode](https://github.com/rupambhardwaj4/CampusCode) and [DevConnect](https://github.com/rupambhardwaj4/DEV-CONNECT).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;theme=github-dark-blue&amp;hide_total_contributions=true">
