@@ -42,10 +42,3 @@ JavaScript · HTML · CSS · React · Framer Motion · Python · Java · Flutter
 - B.Tech in Computer Science and Engineering, Meerut Institute of Technology, 2023–2027
 
 </details>
-
-## Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/output/snake-light.svg" width="960" alt="Animated snake moving through my GitHub contribution graph">
-</picture>
