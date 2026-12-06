@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg?v=3">
-    <img src="banner-light.svg?v=3" width="960" alt="Rupam Bhardwaj — GitHub profile with an animated portrait hologram">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/banner-light.svg" width="960" alt="Rupam Bhardwaj — GitHub profile with an animated portrait hologram">
   </picture>
 </p>
 
@@ -40,5 +40,5 @@ I build web interfaces and full-stack projects. I’m pursuing a B.Tech in Compu
 - **Hackspire 2024** — Frontend Developer
 
 <p align="center">
-  <img src="lanyard.svg?v=3" width="190" alt="Animated ID badge with Rupam Bhardwaj’s portrait">
+  <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/lanyard.svg" width="190" alt="Animated ID badge with Rupam Bhardwaj’s portrait">
 </p>
