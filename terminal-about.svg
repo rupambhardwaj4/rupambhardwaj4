@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="574" viewBox="0 0 840 574" role="img" aria-labelledby="title">
+  <title id="title">About me</title>
+  <style>
+  .frame { fill:#fff; stroke:#0969da; }
+  .inner { fill:none; stroke:#57606a; }
+  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
+  .copy { fill:#1f2328; }
+  .muted { fill:#424a53; }
+  .accent { fill:#0969da; }
+  .gradient-start { stop-color:#1f2328; }
+  .gradient-end { stop-color:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    .frame { fill:#0d1117; stroke:#58a6ff; }
+    .inner { stroke:#8b949e; }
+    .terminal { fill:#161b22; stroke:#456890; }
+    .copy { fill:#f0f6fc; }
+    .muted { fill:#c9d1d9; }
+    .accent { fill:#58a6ff; }
+    .gradient-start { stop-color:#f0f6fc; }
+    .gradient-end { stop-color:#58a6ff; }
+  }
+</style>
+  <defs><linearGradient id="name"><stop class="gradient-start"/><stop class="gradient-end" offset="1"/></linearGradient></defs>
+  <rect class="frame" x="2" y="2" width="836" height="570" rx="24" stroke-width="2"/>
+  <rect class="inner" x="12" y="12" width="816" height="550" rx="17"/>
+  <rect class="terminal" x="34" y="31" width="772" height="41" rx="9"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text class="copy" x="51" y="57" font-size="18">rupam@github:~$ cat about.md</text>
+    <text class="accent" x="785" y="57" font-size="19" text-anchor="end">▮</text>
+  </g>
+  <text x="39" y="131" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#name)">About me</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="21">
+    <text class="accent" x="40" y="172">Software Developer | Full-Stack Web Development</text>
+    <text class="copy" x="40" y="202">Delhi, India</text>
+    <text class="copy" x="40" y="245">I’m a Computer Science and Engineering undergraduate at</text>
+    <text class="copy" x="40" y="275">Meerut Institute of Technology. I build full-stack</text>
+    <text class="copy" x="40" y="305">applications with React.js, Django, Node.js, and</text>
+    <text class="copy" x="40" y="335">PostgreSQL, with an emphasis on REST APIs, backend</text>
+    <text class="copy" x="40" y="365">systems, and algorithmic problem-solving.</text>
+    <text class="copy" x="40" y="408">I’m interested in software architecture, applications</text>
+    <text class="copy" x="40" y="438">that scale, and practical uses of AI. I’m strengthening</text>
+    <text class="copy" x="40" y="468">my Java, data structures, algorithms, and software</text>
+    <text class="copy" x="40" y="498">engineering fundamentals as I pursue a software</text>
+    <text class="copy" x="40" y="528">engineering role.</text>
+  </g>
+</svg>

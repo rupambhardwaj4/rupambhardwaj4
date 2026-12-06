@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="647" viewBox="0 0 840 647" role="img" aria-labelledby="title">
+  <title id="title">DevConnect</title>
+  <style>
+  .frame { fill:#fff; stroke:#0969da; }
+  .inner { fill:none; stroke:#57606a; }
+  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
+  .copy { fill:#1f2328; }
+  .muted { fill:#424a53; }
+  .accent { fill:#0969da; }
+  .gradient-start { stop-color:#1f2328; }
+  .gradient-end { stop-color:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    .frame { fill:#0d1117; stroke:#58a6ff; }
+    .inner { stroke:#8b949e; }
+    .terminal { fill:#161b22; stroke:#456890; }
+    .copy { fill:#f0f6fc; }
+    .muted { fill:#c9d1d9; }
+    .accent { fill:#58a6ff; }
+    .gradient-start { stop-color:#f0f6fc; }
+    .gradient-end { stop-color:#58a6ff; }
+  }
+</style>
+  <defs><linearGradient id="name"><stop class="gradient-start"/><stop class="gradient-end" offset="1"/></linearGradient></defs>
+  <rect class="frame" x="2" y="2" width="836" height="643" rx="24" stroke-width="2"/>
+  <rect class="inner" x="12" y="12" width="816" height="623" rx="17"/>
+  <rect class="terminal" x="34" y="31" width="772" height="41" rx="9"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text class="copy" x="51" y="57" font-size="18">rupam@github:~$ cat projects/devconnect.md</text>
+    <text class="accent" x="785" y="57" font-size="19" text-anchor="end">▮</text>
+  </g>
+  <text x="39" y="131" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#name)">DevConnect</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="21">
+    <text class="copy" x="40" y="172">Developer Networking &amp; Job Matching</text>
+    <text class="accent" x="40" y="215">In development. A full-stack application for developer</text>
+    <text class="accent" x="40" y="245">profiles, job discovery, and recruiter workflows.</text>
+    <text class="accent" x="40" y="288">Stack · React.js, Tailwind CSS, Express.js, Prisma ORM,</text>
+    <text class="accent" x="40" y="318">PostgreSQL, JWT</text>
+    <text class="copy" x="62" y="361">Implemented JWT sessions, bcrypt password hashing, role</text>
+    <circle class="accent" cx="45" cy="354" r="3"/>
+    <text class="copy" x="62" y="391">and ownership checks, Zod validation, and server-side</text>
+    <text class="copy" x="62" y="421">GitHub import.</text>
+    <text class="copy" x="62" y="451">Built deterministic 100-point matching with SQL-side</text>
+    <circle class="accent" cx="45" cy="444" r="3"/>
+    <text class="copy" x="62" y="481">filtering, recruiter job posting management, and</text>
+    <text class="copy" x="62" y="511">application pipelines.</text>
+    <text class="copy" x="62" y="541">The repository documents 123 API checks covering</text>
+    <circle class="accent" cx="45" cy="534" r="3"/>
+    <text class="copy" x="62" y="571">authentication, filtering, permissions, and recruiter and</text>
+    <text class="copy" x="62" y="601">application flows.</text>
+  </g>
+</svg>

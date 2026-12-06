@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="518" viewBox="0 0 840 518" role="img" aria-labelledby="title">
+  <title id="title">Technical skills</title>
+  <style>
+  .frame { fill:#fff; stroke:#0969da; }
+  .inner { fill:none; stroke:#57606a; }
+  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
+  .copy { fill:#1f2328; }
+  .muted { fill:#424a53; }
+  .accent { fill:#0969da; }
+  .gradient-start { stop-color:#1f2328; }
+  .gradient-end { stop-color:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    .frame { fill:#0d1117; stroke:#58a6ff; }
+    .inner { stroke:#8b949e; }
+    .terminal { fill:#161b22; stroke:#456890; }
+    .copy { fill:#f0f6fc; }
+    .muted { fill:#c9d1d9; }
+    .accent { fill:#58a6ff; }
+    .gradient-start { stop-color:#f0f6fc; }
+    .gradient-end { stop-color:#58a6ff; }
+  }
+</style>
+  <defs><linearGradient id="name"><stop class="gradient-start"/><stop class="gradient-end" offset="1"/></linearGradient></defs>
+  <rect class="frame" x="2" y="2" width="836" height="514" rx="24" stroke-width="2"/>
+  <rect class="inner" x="12" y="12" width="816" height="494" rx="17"/>
+  <rect class="terminal" x="34" y="31" width="772" height="41" rx="9"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text class="copy" x="51" y="57" font-size="18">rupam@github:~$ cat skills.md</text>
+    <text class="accent" x="785" y="57" font-size="19" text-anchor="end">▮</text>
+  </g>
+  <text x="39" y="131" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#name)">Technical skills</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="21">
+    <text class="copy" x="62" y="172">Languages · JavaScript, Python, HTML5, CSS3. Familiar</text>
+    <circle class="accent" cx="45" cy="165" r="3"/>
+    <text class="copy" x="62" y="202">with Java and C.</text>
+    <text class="copy" x="62" y="232">Frontend · React.js, Tailwind CSS, Framer Motion, EJS,</text>
+    <circle class="accent" cx="45" cy="225" r="3"/>
+    <text class="copy" x="62" y="262">responsive web design.</text>
+    <text class="copy" x="62" y="292">Backend and APIs · Node.js, Express.js, Django, Django</text>
+    <circle class="accent" cx="45" cy="285" r="3"/>
+    <text class="copy" x="62" y="322">REST Framework, REST APIs, middleware.</text>
+    <text class="copy" x="62" y="352">Databases · PostgreSQL, SQLite.</text>
+    <circle class="accent" cx="45" cy="345" r="3"/>
+    <text class="copy" x="62" y="382">Deployment · Docker Compose, Netlify, Vercel, GitHub</text>
+    <circle class="accent" cx="45" cy="375" r="3"/>
+    <text class="copy" x="62" y="412">Pages, CI/CD.</text>
+    <text class="copy" x="62" y="442">Developer tools · Git, GitHub, VS Code, Figma, Chrome</text>
+    <circle class="accent" cx="45" cy="435" r="3"/>
+    <text class="copy" x="62" y="472">DevTools.</text>
+  </g>
+</svg>

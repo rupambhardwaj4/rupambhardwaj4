@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="763" viewBox="0 0 840 763" role="img" aria-labelledby="title">
+  <title id="title">Experience</title>
+  <style>
+  .frame { fill:#fff; stroke:#0969da; }
+  .inner { fill:none; stroke:#57606a; }
+  .terminal { fill:#f6f8fa; stroke:#8cbbf2; }
+  .copy { fill:#1f2328; }
+  .muted { fill:#424a53; }
+  .accent { fill:#0969da; }
+  .gradient-start { stop-color:#1f2328; }
+  .gradient-end { stop-color:#0969da; }
+  @media (prefers-color-scheme: dark) {
+    .frame { fill:#0d1117; stroke:#58a6ff; }
+    .inner { stroke:#8b949e; }
+    .terminal { fill:#161b22; stroke:#456890; }
+    .copy { fill:#f0f6fc; }
+    .muted { fill:#c9d1d9; }
+    .accent { fill:#58a6ff; }
+    .gradient-start { stop-color:#f0f6fc; }
+    .gradient-end { stop-color:#58a6ff; }
+  }
+</style>
+  <defs><linearGradient id="name"><stop class="gradient-start"/><stop class="gradient-end" offset="1"/></linearGradient></defs>
+  <rect class="frame" x="2" y="2" width="836" height="759" rx="24" stroke-width="2"/>
+  <rect class="inner" x="12" y="12" width="816" height="739" rx="17"/>
+  <rect class="terminal" x="34" y="31" width="772" height="41" rx="9"/>
+  <g font-family="Consolas, Liberation Mono, monospace">
+    <text class="copy" x="51" y="57" font-size="18">rupam@github:~$ cat experience.md</text>
+    <text class="accent" x="785" y="57" font-size="19" text-anchor="end">▮</text>
+  </g>
+  <text x="39" y="131" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="url(#name)">Experience</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="21">
+    <text class="accent" x="40" y="172">Android Developer Virtual Intern · EduSkills and Google</text>
+    <text class="accent" x="40" y="202">for Developers</text>
+    <text class="copy" x="40" y="245">January–March 2025 · Remote</text>
+    <text class="copy" x="40" y="275">Completed a 10-week Android development program and built</text>
+    <text class="copy" x="40" y="305">mobile applications through mentor-guided assignments.</text>
+    <text class="accent" x="40" y="348">Frontend Developer · QT Consultants Limited</text>
+    <text class="copy" x="40" y="391">September–November 2024 · Remote</text>
+    <text class="copy" x="40" y="421">Built responsive interfaces with React.js, HTML5, and</text>
+    <text class="copy" x="40" y="451">CSS3 while maintaining web standards. Conducted user</text>
+    <text class="copy" x="40" y="481">research and developed personas to guide usability</text>
+    <text class="copy" x="40" y="511">improvements.</text>
+    <text class="accent" x="40" y="554">Web Development Virtual Intern · Future Skills Prime</text>
+    <text class="accent" x="40" y="584">(NASSCOM)</text>
+    <text class="copy" x="40" y="627">July–August 2024 · Remote</text>
+    <text class="copy" x="40" y="657">Completed a six-week full-stack development program</text>
+    <text class="copy" x="40" y="687">covering web application development, version control,</text>
+    <text class="copy" x="40" y="717">and deployment.</text>
+  </g>
+</svg>
