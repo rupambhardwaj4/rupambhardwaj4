@@ -47,11 +47,6 @@ Browser-based platform for running code in multiple languages and evaluating sub
 
 ## Technical skills
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,py,react,django,nodejs,postgres,docker,git&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=js,py,react,django,nodejs,postgres,docker,git&amp;theme=light" width="360" alt="JavaScript, Python, React, Django, Node.js, PostgreSQL, Docker, and Git">
-</picture>
-
 - **Languages** · JavaScript, Python, HTML5, CSS3. Familiar with Java and C.
 - **Frontend** · React.js, Tailwind CSS, Framer Motion, EJS, responsive web design.
 - **Backend and APIs** · Node.js, Express.js, Django, Django REST Framework, REST APIs, middleware.
@@ -61,15 +56,18 @@ Browser-based platform for running code in multiple languages and evaluating sub
 
 ## Experience
 
-**Android Developer Virtual Intern · EduSkills and Google for Developers**  
+### Android Developer Virtual Intern · EduSkills and Google for Developers
+
 January–March 2025 · Remote  
 Completed a 10-week Android development program and built mobile applications through mentor-guided assignments.
 
-**Frontend Developer · QT Consultants Limited**  
+### Frontend Developer · QT Consultants Limited
+
 September–November 2024 · Remote  
 Built responsive interfaces with React.js, HTML5, and CSS3 while maintaining web standards. Conducted user research and developed personas to guide usability improvements.
 
-**Web Development Virtual Intern · Future Skills Prime (NASSCOM)**  
+### Web Development Virtual Intern · Future Skills Prime (NASSCOM)
+
 July–August 2024 · Remote  
 Completed a six-week full-stack development program covering web application development, version control, and deployment.
 
@@ -90,6 +88,6 @@ Meerut Institute of Technology, Meerut · 2023–2027 (expected) · SGPA 7.8/10
 [Live contribution graph](https://github.com/rupambhardwaj4#js-contribution-activity-description) · [Public repositories](https://github.com/rupambhardwaj4?tab=repositories) · See repository language breakdowns on [CampusCode](https://github.com/rupambhardwaj4/CampusCode) and [DevConnect](https://github.com/rupambhardwaj4/DEV-CONNECT).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;theme=github-dark-blue&amp;hide_total_contributions=true">
-  <img src="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;theme=default&amp;hide_total_contributions=true" width="420" alt="Current and longest GitHub contribution streaks">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;hide_total_contributions=true&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=58A6FF&amp;sideLabels=C9D1D9&amp;dates=C9D1D9">
+  <img src="https://streak-stats.demolab.com/?user=rupambhardwaj4&amp;hide_total_contributions=true&amp;background=FFFFFF&amp;border=D0D7DE&amp;stroke=D0D7DE&amp;ring=0969DA&amp;fire=0969DA&amp;currStreakNum=1F2328&amp;sideNums=1F2328&amp;currStreakLabel=0969DA&amp;sideLabels=424A53&amp;dates=424A53" width="420" alt="Current and longest GitHub contribution streaks">
 </picture>
