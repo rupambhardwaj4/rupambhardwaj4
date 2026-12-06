@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="61" viewBox="0 0 960 61" role="img" aria-labelledby="title">
-  <title id="title">> Featured repositories</title>
+  <title id="title">Popular and featured repositories</title>
   <style>
     .panel { fill:#fff; stroke:#737373; }
     .title { fill:#131313; font-weight:700; }
@@ -12,7 +12,7 @@
   </style>
   <rect class="panel" x="1" y="1" width="958" height="59" rx="15" stroke-width="2"/>
   <g font-family="ui-monospace,Consolas,monospace">
-    <text class="title" x="30" y="41" font-size="28">> Featured repositories</text>
+    <text class="title" x="30" y="41" font-size="28">> Popular and featured repositories</text>
 
 
   </g>

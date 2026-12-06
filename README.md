@@ -16,15 +16,23 @@
 </p>
 
 <p align="center">
-  <img src="profile-projects.svg?v=1" width="960" alt="Featured repositories">
+  <img src="profile-projects.svg?v=2" width="960" alt="Popular and featured repositories">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rupambhardwaj4/CampusCode"><img src="profile-campuscode.svg?v=1" width="960" alt="CampusCode. Browser-based code execution and judging.. Node.js, Express, PostgreSQL, Docker, and Piston."></a>
+  <a href="https://github.com/rupambhardwaj4/rupambhardwaj4"><img src="profile-repository.svg?v=1" width="960" alt="rupambhardwaj4. GitHub profile README and black-and-white animations."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/CampusCode"><img src="profile-campuscode.svg?v=1" width="960" alt="CampusCode. Browser-based code execution and judging. Node.js, Express, PostgreSQL, Docker, and Piston."></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rupambhardwaj4/Portfolio"><img src="profile-portfolio.svg?v=1" width="960" alt="Portfolio. Personal portfolio with responsive layouts and motion."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/Fooddelivery"><img src="profile-fooddelivery.svg?v=1" width="960" alt="Fooddelivery. Food delivery project written in JavaScript."></a>
 </p>
 
 <p align="center">
