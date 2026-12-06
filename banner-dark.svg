@@ -12,14 +12,14 @@
   </style>
   <rect x="2" y="2" width="516" height="194" rx="14" fill="#101010" stroke="#ffffff" stroke-width="2"/>
   <rect x="8" y="8" width="504" height="182" rx="10" fill="none" stroke="#777777"/>
-  <g font-family="Consolas, Liberation Mono, monospace" font-size="10">
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="12">
     <circle cx="28" cy="29" r="2" fill="#ffffff"/><circle cx="36" cy="29" r="2" fill="#cccccc"/><circle cx="44" cy="29" r="2" fill="#777777"/>
     <rect x="24" y="43" width="303" height="25" rx="5" fill="#191919" stroke="#777777"/>
     <text x="33" y="59" fill="#ffffff">rupam@github:~$ cat README.md</text>
-    <rect class="cursor" x="207" y="51" width="5" height="9" fill="#ffffff"/>
+    <rect class="cursor" x="241" y="51" width="5" height="9" fill="#ffffff"/>
     <text x="26" y="88" fill="#cccccc">HELLO, I'M</text>
-    <text x="26" y="107" fill="#ffffff" font-size="12" font-weight="bold">Rupam Bhardwaj</text>
-    <text x="26" y="123" fill="#cccccc">Software Developer | Full-Stack Web Development</text>
+    <text x="26" y="110" fill="#ffffff" font-size="20" font-weight="bold">Rupam Bhardwaj</text>
+    <text x="26" y="126" fill="#cccccc">Software Developer · Full-Stack Web</text>
     <rect x="24" y="136" width="303" height="32" rx="5" fill="#191919" stroke="#777777"/>
     <text x="33" y="155" fill="#ffffff">const github = "rupambhardwaj4";</text>
   </g>

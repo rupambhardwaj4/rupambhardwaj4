@@ -25,11 +25,11 @@
   <rect class="inner" x="7.42857" y="6" width="505.143" height="311.5" rx="10.2"/>
   <rect class="terminal" x="21.0476" y="15.5" width="477.905" height="20.5" rx="5.4"/>
   <g font-family="Consolas, Liberation Mono, monospace">
-    <text class="copy" x="31.5714" y="28.5" font-size="10">rupam@github:~$ cat projects/smartslot.md</text>
-    <text class="accent" x="485.952" y="28.5" font-size="10" text-anchor="end">▮</text>
+    <text class="copy" x="31.5714" y="28.5" font-size="11">rupam@github:~$ cat projects/smartslot.md</text>
+    <text class="accent" x="485.952" y="28.5" font-size="11" text-anchor="end">▮</text>
   </g>
-  <text x="24.1429" y="65.5" font-family="Georgia, serif" font-size="12" font-weight="bold" fill="url(#name)">SmartSlot</text>
-  <g font-family="Consolas, Liberation Mono, monospace" font-size="10">
+  <text x="24.1429" y="65.5" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="url(#name)">SmartSlot</text>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="13">
     <text class="copy" x="24.7619" y="86">Timetable Optimization &amp; Scheduling System</text>
     <text class="copy" x="24.7619" y="107.5">Academic minor project that generates clash-free weekly</text>
     <text class="copy" x="24.7619" y="122.5">timetables by modeling faculty, sections, rooms, and time</text>
