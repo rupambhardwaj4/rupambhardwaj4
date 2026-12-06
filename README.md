@@ -5,39 +5,55 @@
   </picture>
 </p>
 
-# Rupam Bhardwaj
+<p align="center">
+  <img src="profile-about.svg?v=1" width="960" alt="About me. I build web interfaces and full-stack applications. I am a B.Tech CSE student at Meerut Institute of Technology and work in frontend development and AI integration.">
+</p>
 
-I build web interfaces and full-stack projects. I’m pursuing a B.Tech in Computer Science and Engineering at Meerut Institute of Technology, with interests in frontend development and AI integration.
+<p align="center">
+  <a href="https://www.linkedin.com/in/rupam-bhardwaj-260b61319/"><img src="profile-linkedin.svg?v=1" width="150" alt="LinkedIn"></a>
+  <a href="mailto:rupambhardwaj4@gmail.com"><img src="profile-email.svg?v=1" width="150" alt="Email"></a>
+  <a href="https://rupambhardwaj4.github.io/Portfolio/"><img src="profile-live.svg?v=1" width="150" alt="Live portfolio"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/rupam-bhardwaj-260b61319/) · [Email](mailto:rupambhardwaj4@gmail.com) · [Portfolio](https://rupambhardwaj4.github.io/Portfolio/)
+<p align="center">
+  <img src="profile-projects.svg?v=1" width="960" alt="Featured repositories">
+</p>
 
-## Featured repositories
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/CampusCode"><img src="profile-campuscode.svg?v=1" width="960" alt="CampusCode. Browser-based code execution and judging.. Node.js, Express, PostgreSQL, Docker, and Piston."></a>
+</p>
 
-- [**CampusCode**](https://github.com/rupambhardwaj4/CampusCode) runs and judges code in the browser. Built with Node.js, Express, PostgreSQL, Docker, and Piston.
-- [**Portfolio**](https://github.com/rupambhardwaj4/Portfolio) showcases my work with responsive layouts, motion, and lazy-loaded content.
-- [**Yum Maker**](https://github.com/rupambhardwaj4/Yum-Maker) is a recipe generator with a responsive web interface.
-- [**Velliton HR**](https://github.com/rupambhardwaj4/VellitonHr) brings recruitment, payroll, and compliance workflows into one application.
-- [**QT Consultancy**](https://github.com/rupambhardwaj4/QT-consultancy) is a responsive website for a consultancy.
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/Portfolio"><img src="profile-portfolio.svg?v=1" width="960" alt="Portfolio. Personal portfolio with responsive layouts and motion."></a>
+</p>
 
-[Browse all repositories](https://github.com/rupambhardwaj4?tab=repositories)
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/Yum-Maker"><img src="profile-yum.svg?v=1" width="960" alt="Yum Maker. Recipe generator with a responsive web interface."></a>
+</p>
 
-## GitHub activity
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/VellitonHr"><img src="profile-velliton.svg?v=1" width="960" alt="Velliton HR. Recruitment, payroll, and compliance workflows."></a>
+</p>
 
-<a href="https://github.com/rupambhardwaj4#contribution-activity"><img src="activity.svg?v=1" width="760" alt="GitHub snapshot for 6 December 2026: 154 contributions in the last year, 16 repositories, and 5 featured projects"></a>
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4/QT-consultancy"><img src="profile-qt.svg?v=1" width="960" alt="QT Consultancy. Responsive website for a consultancy."></a>
+</p>
 
-## Technologies
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4?tab=repositories"><img src="profile-all.svg?v=1" width="210" alt="Browse all repositories"></a>
+</p>
 
-- **Frontend** — JavaScript, HTML, CSS, React, and Framer Motion
-- **Backend and tools** — Node.js, Express, PostgreSQL, Docker, and Git
-- **Other languages and platforms** — Python, Java, and Flutter
+<p align="center">
+  <img src="profile-stack.svg?v=1" width="960" alt="Technologies. Frontend: JavaScript, HTML, CSS, React, and Framer Motion. Backend: Node.js, Express, PostgreSQL, and Docker. Also Git, Python, Java, and Flutter.">
+</p>
 
-## Experience
+<p align="center">
+  <img src="profile-experience.svg?v=1" width="960" alt="Experience. Frontend intern at Qualithar Consultancy, July 2025. Android intern through EduSkills and Google, January–March 2025. Frontend developer at QT Consultants, September–November 2024. Web intern through NASSCOM Future Skills Prime, July–August 2024. Frontend developer at Hackspire, 2024.">
+</p>
 
-- **Qualithar Consultancy** — Frontend Developer Intern, July 2025
-- **EduSkills and Google for Developers** — Android Developer Virtual Intern, January–March 2025
-- **QT Consultants** — Frontend Developer, September–November 2024
-- **Future Skills Prime (NASSCOM)** — Web Development Virtual Intern, July–August 2024
-- **Hackspire 2024** — Frontend Developer
+<p align="center">
+  <a href="https://github.com/rupambhardwaj4#contribution-activity"><img src="profile-activity.svg?v=1" width="960" alt="GitHub activity snapshot, 6 December 2026: 154 contributions in the last year and 16 repositories. Open current activity."></a>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/rupambhardwaj4/rupambhardwaj4/597b143ab85e522962318a791c5b7662a5bb583a/lanyard.svg" width="190" alt="Animated ID badge with Rupam Bhardwaj’s portrait">

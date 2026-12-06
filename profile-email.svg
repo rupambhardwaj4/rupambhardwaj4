@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="58" viewBox="0 0 230 58" role="img" aria-labelledby="title">
+  <title id="title">Email</title>
+  <style>
+    .panel { fill:#fff; stroke:#737373; }
+    .title { fill:#131313; font-weight:700; }
+    .body { fill:#454545; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill:#101010; stroke:#767676; }
+      .title { fill:#fff; }
+      .body { fill:#c3c3c3; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="228" height="56" rx="9" stroke-width="2"/>
+  <g font-family="ui-monospace,Consolas,monospace">
+    <text class="title" x="16" y="36" font-size="20">Email</text>
+
+    <text class="body" x="206" y="36" text-anchor="end" font-size="20">↗</text>
+  </g>
+</svg>

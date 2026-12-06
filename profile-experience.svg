@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" aria-labelledby="title">
+  <title id="title">> Experience</title>
+  <style>
+    .panel { fill:#fff; stroke:#737373; }
+    .title { fill:#131313; font-weight:700; }
+    .body { fill:#454545; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill:#101010; stroke:#767676; }
+      .title { fill:#fff; }
+      .body { fill:#c3c3c3; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="229" rx="15" stroke-width="2"/>
+  <g font-family="ui-monospace,Consolas,monospace">
+    <text class="title" x="30" y="41" font-size="28">> Experience</text>
+    <text class="body" x="30" y="76" font-size="23">Qualithar Consultancy · Frontend intern · Jul 2025</text>
+    <text class="body" x="30" y="110" font-size="23">EduSkills / Google · Android intern · Jan–Mar 2025</text>
+    <text class="body" x="30" y="144" font-size="23">QT Consultants · Frontend developer · Sep–Nov 2024</text>
+    <text class="body" x="30" y="178" font-size="23">NASSCOM Future Skills Prime · Web intern · Jul–Aug 2024</text>
+    <text class="body" x="30" y="212" font-size="23">Hackspire · Frontend developer · 2024</text>
+
+  </g>
+</svg>

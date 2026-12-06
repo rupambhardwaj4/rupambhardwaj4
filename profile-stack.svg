@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="163" viewBox="0 0 960 163" role="img" aria-labelledby="title">
+  <title id="title">> Technologies</title>
+  <style>
+    .panel { fill:#fff; stroke:#737373; }
+    .title { fill:#131313; font-weight:700; }
+    .body { fill:#454545; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill:#101010; stroke:#767676; }
+      .title { fill:#fff; }
+      .body { fill:#c3c3c3; }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="958" height="161" rx="15" stroke-width="2"/>
+  <g font-family="ui-monospace,Consolas,monospace">
+    <text class="title" x="30" y="41" font-size="28">> Technologies</text>
+    <text class="body" x="30" y="76" font-size="23">Frontend    JavaScript · HTML · CSS · React · Framer Motion</text>
+    <text class="body" x="30" y="110" font-size="23">Backend     Node.js · Express · PostgreSQL · Docker</text>
+    <text class="body" x="30" y="144" font-size="23">Other       Git · Python · Java · Flutter</text>
+
+  </g>
+</svg>
